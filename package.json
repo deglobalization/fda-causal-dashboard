@@ -1,0 +1,21 @@
+{
+  "name": "fda-causal-inference-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "description": "FDA 사전 심사 승인 예측 및 주가 영향 분석 - 인과적 추론 대시보드",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.12.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}
